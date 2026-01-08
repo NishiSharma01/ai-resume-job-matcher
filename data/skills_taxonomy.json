@@ -1,0 +1,159 @@
+{
+  "programming_languages": [
+    "python",
+    "java",
+    "sql",
+    "scala",
+    "javascript",
+    "typescript",
+    "c",
+    "c++",
+    "c#",
+    "go",
+    "golang",
+    "rust",
+    "php",
+    "r",
+    "bash",
+    "shell scripting"
+  ],
+
+  "python_frameworks_libraries": [
+    "django",
+    "flask",
+    "fastapi",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "tensorflow",
+    "pytorch",
+    "keras",
+    "matplotlib",
+    "seaborn",
+    "nltk",
+    "spacy",
+    "sentence transformers"
+  ],
+
+  "java_frameworks": [
+    "spring",
+    "spring boot",
+    "hibernate",
+    "jpa",
+    "maven",
+    "gradle"
+  ],
+
+  "javascript_frameworks": [
+    "react",
+    "angular",
+    "vue",
+    "nodejs",
+    "node.js",
+    "express",
+    "next.js",
+    "nestjs"
+  ],
+
+  "data_engineering": [
+    "etl",
+    "elt",
+    "data pipeline",
+    "data ingestion",
+    "batch processing",
+    "stream processing",
+    "apache spark",
+    "spark",
+    "kafka",
+    "airflow",
+    "hadoop",
+    "data lake",
+    "data warehouse"
+  ],
+
+  "machine_learning": [
+    "machine learning",
+    "deep learning",
+    "nlp",
+    "natural language processing",
+    "computer vision",
+    "feature engineering",
+    "model training",
+    "model evaluation",
+    "model deployment",
+    "mlops"
+  ],
+
+  "backend_engineering": [
+    "rest api",
+    "graphql",
+    "microservices",
+    "backend development",
+    "api development",
+    "authentication",
+    "authorization"
+  ],
+
+  "frontend_development": [
+    "html",
+    "css",
+    "sass",
+    "tailwind css",
+    "bootstrap",
+    "frontend development",
+    "ui development"
+  ],
+
+  "cloud_platforms": [
+    "aws",
+    "azure",
+    "gcp",
+    "cloud computing",
+    "s3",
+    "ec2",
+    "lambda",
+    "azure data lake",
+    "cloud storage"
+  ],
+
+  "devops_tools": [
+    "docker",
+    "kubernetes",
+    "ci cd",
+    "git",
+    "github",
+    "gitlab",
+    "jenkins",
+    "terraform"
+  ],
+
+  "databases_warehousing": [
+    "postgresql",
+    "mysql",
+    "mongodb",
+    "redis",
+    "snowflake",
+    "bigquery",
+    "redshift",
+    "oracle"
+  ],
+
+  "analytics_bi": [
+    "data analysis",
+    "data analytics",
+    "business intelligence",
+    "power bi",
+    "tableau",
+    "excel"
+  ],
+
+  "management_leadership": [
+    "project management",
+    "stakeholder management",
+    "team leadership",
+    "technical leadership",
+    "mentoring",
+    "agile",
+    "scrum"
+  ]
+}

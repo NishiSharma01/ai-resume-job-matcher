@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+pypdf
+nltk
+spacy
+sentence-transformers
+scikit-learn
+python-docx
+requests
+numpy
